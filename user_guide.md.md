@@ -45,10 +45,8 @@ For more refined results, click **Advance Your Search with Filters**. You can fi
 Screenshot Placeholder: *Add screenshot showing advanced search filters*
 
 ### 3.3 Thematic Areas
-You can also perform a **Quick Search** by selecting thematic areas directly from the homepage. These areas include:
-- **Public Health Resources**
-- **Research & Development (R&D)**
-- **Determinants of Health Indicators**
+You can also perform a **Quick Search** by selecting thematic areas directly from the homepage. 
+
 
 ---
 
