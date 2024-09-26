@@ -1,4 +1,4 @@
-Welcome to the knowledge_hub wiki!
+Welcome to the Africa CDC knowledge hub wiki!
 # Table of Contents
 
 This Table of Contents will help you navigate through the Africa CDC Knowledge Hub documentation.
