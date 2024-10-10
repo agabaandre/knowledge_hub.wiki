@@ -1,4 +1,5 @@
-Welcome to the Africa CDC knowledge hub wiki!
+Welcome to the Africa CDC Knowledge Hub Wiki!
+
 # Table of Contents
 
 This Table of Contents will help you navigate through the Africa CDC Knowledge Hub documentation.
@@ -70,3 +71,16 @@ This Table of Contents will help you navigate through the Africa CDC Knowledge H
 
 ---
 
+## 5. [API Documentation](api_documentation.md)
+
+- [5.1 Authentication](api_documentation.md#authentication)
+- [5.2 User Endpoints](api_documentation.md#user-endpoints)
+  - [2.1 Login](api_documentation.md#login)
+  - [2.2 Get User Profile](api_documentation.md#get-user-profile)
+- [5.3 Resource Endpoints](api_documentation.md#resource-endpoints)
+  - [3.1 List Resources](api_documentation.md#list-resources)
+  - [3.2 Get Resource Details](api_documentation.md#get-resource-details)
+  - [3.3 Create Resource](api_documentation.md#create-resource)
+  - [3.4 Update Resource](api_documentation.md#update-resource)
+  - [3.5 Delete Resource](api_documentation.md#delete-resource)
+- [5.4 Error Handling](api_documentation.md#error-handling)
